@@ -13,3 +13,9 @@ awesome wiki
 # Adding function interaction to generators
 
 [**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Adding-effects-to-generators)
+
+# C++ Stuff
+
+[**Blueprint getters and setters**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Accessors)
+
+[**Calling C++ functions when changing a value in details panel**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Post-edit-change-property)

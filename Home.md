@@ -16,6 +16,6 @@ awesome wiki
 
 # C++ Stuff
 
-[**Blueprint getters and setters**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Accessors)
+[**Blueprint getters and setters**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Blueprint-getters-and-setters)
 
 [**Calling C++ functions when changing a value in details panel**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Post-edit-change-property)

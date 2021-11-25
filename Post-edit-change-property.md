@@ -34,6 +34,6 @@ Here we are simply checking if the property name we just assigned is equal to th
 ```cpp
 GET_MEMBER_NAME_CHECKED()
 ```
-This macro is simply asking <ADoor> "Hey, do you have a UPROPERTY named <bIsLocked>?"
+This macro is simply asking the ADoor class "Hey, do you have a UPROPERTY named bIsLocked?"
 
 Inside that if statement is where you can call the custom code you want. In this case I'm simply calling the setter function I use in C++ and Blueprints. By doing this, you can successfully call code during editor time and guarantee that there are no discrepancies on any of your accessors!

@@ -10,6 +10,8 @@ awesome wiki
 
 [**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Using-Triggers)
 
+[**Scriptable Triggers**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Scriptable-Triggers)
+
 # Adding function interaction to generators
 
 [**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Adding-effects-to-generators)

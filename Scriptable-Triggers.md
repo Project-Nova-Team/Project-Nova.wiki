@@ -1,7 +1,7 @@
 Scriptable triggers are custom triggers that let you execute any logic you want when the player or enemies enter a trigger region. To create one, start by heading to the project directory
 
 ```
-Content/Blueprints/Gampeplay/Triggers
+Content/Blueprints/Gameplay/Triggers
 ```
 
 Right click the ScriptableTrigger object and press "Create Child Blueprint Class"

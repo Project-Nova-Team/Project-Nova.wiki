@@ -6,15 +6,22 @@ awesome wiki
 
 [**Respawning AI With Triggers**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Respawning-AI-with-Triggers)
 
-# Using Triggers
+# Gameplay stuff
+
+## Scripting
+
+[**Adding functional interaction to generators**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Adding-effects-to-generators)
+
+## Using Triggers
 
 [**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Using-Triggers)
 
 [**Scriptable Triggers**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Scriptable-Triggers)
 
-# Adding function interaction to generators
+## Misc
 
-[**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Adding-effects-to-generators)
+[**Increasing size of interactable object detection**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Changing-collision-of-interactable-objects)
+
 
 # C++ Stuff
 

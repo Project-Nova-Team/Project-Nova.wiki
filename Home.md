@@ -6,23 +6,23 @@
 
 # Design
 
-## Set up AI
+### Set up AI
 
 [**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Setting-up-AI)
 
 [**Respawning AI With Triggers**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Respawning-AI-with-Triggers)
 
-## Scripting
+### Scripting
 
 [**Adding functional interaction to generators**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Adding-effects-to-generators)
 
-## Using Triggers
+### Using Triggers
 
 [**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Using-Triggers)
 
 [**Scriptable Triggers**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Scriptable-Triggers)
 
-## Misc
+### Misc
 
 [**Increasing size of interactable object detection**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Changing-collision-of-interactable-objects)
 

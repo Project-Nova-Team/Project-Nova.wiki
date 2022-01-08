@@ -1,12 +1,16 @@
-awesome wiki
+# Getting Started
 
-# Set up AI
+# Art
+
+# Audio
+
+# Design
+
+## Set up AI
 
 [**Video**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Setting-up-AI)
 
 [**Respawning AI With Triggers**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Respawning-AI-with-Triggers)
-
-# Gameplay stuff
 
 ## Scripting
 
@@ -22,8 +26,7 @@ awesome wiki
 
 [**Increasing size of interactable object detection**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Changing-collision-of-interactable-objects)
 
-
-# C++ Stuff
+# Engineering
 
 [**Blueprint getters and setters**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Blueprint-getters-and-setters)
 

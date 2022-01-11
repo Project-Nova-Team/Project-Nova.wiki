@@ -6,11 +6,17 @@
 
 [**File naming conventions**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Art-file-naming-conventions)
 
-[**Importing files into unreal**]()
+[**Importing files into unreal**](https://www.youtube.com/watch?v=wAqkAExidfk)
 
-[**Re-importing files**]()
+[**Re-importing files**](https://www.youtube.com/watch?v=p9UP2TieBds)
 
-[**Changing how bright an emissive an object is**]()
+[**Importing objects composed of multiple parts**](https://www.youtube.com/watch?v=wAqkAExidfk)
+
+[**Emissive materials**](https://www.youtube.com/watch?v=5UrbRotyOig)
+
+[**Multiple material slots imports**]()
+
+[**Making collision**]()
 
 # Audio
 

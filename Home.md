@@ -22,9 +22,9 @@
 
 # Audio
 
-[**File naming cheat sheet**]()
+[**File naming cheat sheet**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Audio-file-name-cheat-sheet)
 
-[**File naming conventions**]()
+[**File naming conventions**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Audio-file-naming-conventions)
 
 [**Importing files into unreal**]()
 

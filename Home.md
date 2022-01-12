@@ -6,7 +6,7 @@
 
 [**Download GitHub Desktop**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Downloading-GitHub-Desktop)
 
-[**Getting Project Nova up and running**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Getting-Project-Nova-open-in-Unreal)
+[**Getting Project Nova open in Unreal**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Getting-Project-Nova-open-in-Unreal)
 
 [**Unreal Engine basics**](https://www.youtube.com/watch?v=pjjxioi1Erk)
 
@@ -18,7 +18,7 @@
 
 [**File naming conventions**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Art-file-naming-conventions)
 
-[**Importing files into unreal**](https://www.youtube.com/watch?v=wAqkAExidfk)
+[**Importing files into Unreal**](https://www.youtube.com/watch?v=wAqkAExidfk)
 
 [**Re-importing files**](https://www.youtube.com/watch?v=p9UP2TieBds)
 
@@ -36,7 +36,7 @@
 
 [**File naming conventions**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Audio-file-naming-conventions)
 
-[**Importing files into unreal**](https://www.youtube.com/watch?v=fHY3RL8kAgk)
+[**Importing files into Unreal**](https://www.youtube.com/watch?v=fHY3RL8kAgk)
 
 # Design
 

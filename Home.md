@@ -26,9 +26,7 @@
 
 [**File naming conventions**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Audio-file-naming-conventions)
 
-[**Importing files into unreal**]()
-
-[**Re-importing files**]()
+[**Importing files into unreal**](https://www.youtube.com/watch?v=fHY3RL8kAgk)
 
 # Design
 

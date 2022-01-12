@@ -16,8 +16,8 @@ General rules of thumb:
 
 | Type of mesh  |  Prefix |
 | ------------- | ------------- |
-| Static (not rigged)  | SM_<MeshName>  |
-| Skeletal (rigged/animated)  | SK_<MeshName>  |
+| Static (not rigged)  | SM_  |
+| Skeletal (rigged/animated)  | SK_  |
 
 | Example object(s)  |  Example name |
 | ------------- | ------------- |

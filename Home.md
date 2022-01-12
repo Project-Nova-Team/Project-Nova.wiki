@@ -1,5 +1,7 @@
 # Getting Started
 
+[**Unreal Engine basics**](https://www.youtube.com/watch?v=pjjxioi1Erk)
+
 # Art
 
 [**File naming cheat sheet**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Art-file-name-cheat-sheet)
@@ -14,7 +16,7 @@
 
 [**Emissive materials**](https://www.youtube.com/watch?v=5UrbRotyOig)
 
-[**Multiple material slots imports**]()
+[**Multiple material slots imports**](https://www.youtube.com/watch?v=nET0-rJzeCY)
 
 [**Making collision**]()
 

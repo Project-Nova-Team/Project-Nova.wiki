@@ -1,6 +1,16 @@
 # Getting Started
 
+[**Download Unreal Engine**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Downloading-Unreal-Engine)
+
+[**Download Visual Studio 2019**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Downloading-Visual-Studio-2019)
+
+[**Download GitHub Desktop**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Downloading-GitHub-Desktop)
+
+[**Getting Project Nova up and running**](https://github.com/Project-Nova-Team/Project-Nova/wiki/Getting-Project-Nova-open-in-Unreal)
+
 [**Unreal Engine basics**](https://www.youtube.com/watch?v=pjjxioi1Erk)
+
+[**Pushing changes to GitHub**](https://www.youtube.com/watch?v=VHgNEQz7XYA)
 
 # Art
 

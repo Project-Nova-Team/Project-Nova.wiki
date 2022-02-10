@@ -27,6 +27,7 @@
 | Height | _H |
 | Specular | _S |
 | Metallic | _M |
+| Opacity | _OP |
 
 | Example Texture | Example name |
 | ------------- | ------------- |
